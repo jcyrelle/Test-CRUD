@@ -1,0 +1,224 @@
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #254D70;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Page title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #EFE4D2;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #EFE4D2;
+}
+
+/* Success & Error messages */
+.success {
+    background: #e6ffed;
+    border: 1px solid #34d058;
+    color: #22863a;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background: #ffeef0;
+    border: 1px solid #d73a49;
+    color: #86181d;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Form labels */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Make form inputs full width */
+form input[type="text"],
+form input[type="email"] {
+    width: 400px;      /* reduce box width */
+    display: block;
+    margin: 8px auto;  /* center input fields */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Button style */
+form input[type="submit"] {
+    margin-top: 15px;
+    background: #4a90e2;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: #1d5fbf;
+}
+
+/* Table container */
+table {
+    width: 100%;
+    border-collapse: separate; /* important for rounded cells */
+    border-spacing: 15px;      /* spacing between cells */
+    margin: 20px 0;
+}
+
+/* Header cells */
+table th {
+    background: #fff2eb;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* Data cells */
+table td {
+    background: #fff2eb;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+/* Action buttons container */
+table td a {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 4px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+/* Edit button */
+table td a[href*="update"] {
+    background: #4a90e2;
+    color: white;
+    border: 1px solid #4a90e2;
+}
+
+table td a[href*="update"]:hover {
+    background: #1d5fbf;
+}
+
+/* Delete button */
+table td a[href*="delete"] {
+    background: #e74c3c;
+    color: white;
+    border: 1px solid #e74c3c;
+}
+
+table td a[href*="delete"]:hover {
+    background: #c0392b;
+}
+
+
+/* Update User Container */
+.update-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 100px;
+    background: #254D70;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.update-container h2 {
+    margin-bottom: 25px;
+    color: #EFE4D2;
+}
+
+/* Form Row - Side by Side Inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* spacing between rows */
+}
+
+/* Input Groups */
+.form-group {
+    display: flex;
+    align-items: center;  /* vertically center label and input */
+    justify-content: center; /* center whole row */
+    gap: 15px;  /* space between label and input */
+    margin-bottom: 12px;/* space between label and input */
+}
+
+.form-group label {
+    width: px;       /* fixed width so both align properly */
+    font-weight: bold;
+    color: #EFE4D2;     /* matches your theme */
+    text-align: right; 
+}
+
+.form-group input {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Submit Button */
+.update-container button {
+    background: #4a90e2;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.update-container button:hover {
+    background: #1d5fbf;
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2c5d8a;  /* base color */
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;  /* smooth hover animation */
+}
+
+button:hover {
+    background-color: #1b3f5c;  /* darker shade */
+    transform: scale(1.05);     /* slightly bigger */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2); /* glow effect */
+}
+
